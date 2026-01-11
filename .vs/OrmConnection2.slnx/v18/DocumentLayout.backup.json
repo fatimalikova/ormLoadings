@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|c:\\users\\fatimakhm\\desktop\\ormcon2\\ormconnection2\\ormconnection2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|solutionrelative:ormconnection2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|c:\\users\\fatimakhm\\desktop\\ormcon2\\ormconnection2\\ormconnection2\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|solutionrelative:ormconnection2\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|c:\\users\\fatimakhm\\desktop\\ormcon2\\ormconnection2\\ormconnection2\\data\\configurations\\studentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|solutionrelative:ormconnection2\\data\\configurations\\studentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|c:\\users\\fatimakhm\\desktop\\ormcon2\\ormconnection2\\ormconnection2\\data\\configurations\\studentdetailconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|solutionrelative:ormconnection2\\data\\configurations\\studentdetailconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|c:\\users\\fatimakhm\\desktop\\ormcon2\\ormconnection2\\ormconnection2\\models\\studentdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|solutionrelative:ormconnection2\\models\\studentdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|c:\\users\\fatimakhm\\desktop\\ormcon2\\ormconnection2\\ormconnection2\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|solutionrelative:ormconnection2\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|c:\\users\\fatimakhm\\desktop\\ormcon2\\ormconnection2\\ormconnection2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|solutionrelative:ormconnection2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|c:\\users\\fatimakhm\\desktop\\ormcon2\\ormconnection2\\ormconnection2\\data\\migrations\\20260111101154_mig_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9DC21BB-9ADE-4F83-B850-D2988A0B44AD}|OrmConnection2\\OrmConnection2.csproj|solutionrelative:ormconnection2\\data\\migrations\\20260111101154_mig_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentDetailConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Data\\Configurations\\StudentDetailConfiguration.cs",
+              "RelativeDocumentMoniker": "OrmConnection2\\Data\\Configurations\\StudentDetailConfiguration.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Data\\Configurations\\StudentDetailConfiguration.cs",
+              "RelativeToolTip": "OrmConnection2\\Data\\Configurations\\StudentDetailConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T10:44:08.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Data\\Configurations\\StudentConfiguration.cs",
+              "RelativeDocumentMoniker": "OrmConnection2\\Data\\Configurations\\StudentConfiguration.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Data\\Configurations\\StudentConfiguration.cs",
+              "RelativeToolTip": "OrmConnection2\\Data\\Configurations\\StudentConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T10:42:58.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Models\\Group.cs",
+              "RelativeDocumentMoniker": "OrmConnection2\\Models\\Group.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Models\\Group.cs*",
+              "RelativeToolTip": "OrmConnection2\\Models\\Group.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T10:36:32.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "OrmConnection2\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Models\\Student.cs",
+              "RelativeToolTip": "OrmConnection2\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T10:28:40.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentDetail.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Models\\StudentDetail.cs",
+              "RelativeDocumentMoniker": "OrmConnection2\\Models\\StudentDetail.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Models\\StudentDetail.cs",
+              "RelativeToolTip": "OrmConnection2\\Models\\StudentDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T10:24:03.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Program.cs",
+              "RelativeDocumentMoniker": "OrmConnection2\\Program.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Program.cs",
+              "RelativeToolTip": "OrmConnection2\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAqwCcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T10:18:44.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260111101154_mig_1.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Data\\Migrations\\20260111101154_mig_1.cs",
+              "RelativeDocumentMoniker": "OrmConnection2\\Data\\Migrations\\20260111101154_mig_1.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Data\\Migrations\\20260111101154_mig_1.cs",
+              "RelativeToolTip": "OrmConnection2\\Data\\Migrations\\20260111101154_mig_1.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwEgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T10:17:52.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "OrmConnection2\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\OrmCon2\\OrmConnection2\\OrmConnection2\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "OrmConnection2\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T10:17:31.815Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
